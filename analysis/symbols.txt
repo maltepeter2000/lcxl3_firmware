@@ -1,0 +1,11 @@
+# <address> <name> [func|data]   (LCXL3 1.2 build 1563.1282, image at 0x08008000)
+0x08023866 midi_system_msg_filter func
+0x080238dc daw_sysex_dispatch func
+0x08023984 bitmap_ack_template data
+0x0802398c daw_mode_sysex func
+0x0801253c display_bitmap_load func
+0x080125ea display_bitmap_ack_poll func
+0x08012610 g_display_bitmap_state data
+0x0801ff18 display_text_field func
+0x08020020 display_text_trigger func
+0x08023520 daw_send_short func
